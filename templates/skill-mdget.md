@@ -1,6 +1,6 @@
 ---
 name: mdget
-description: Fetch a web page as clean Markdown with the mdget CLI (reader-mode extraction, no summarizing model in between). Use it to read HTML pages such as docs, articles and READMEs in place of curl, wget or WebFetch; `-m` returns only title, word count and excerpt for triage. It rejects PDFs, feeds and binary files and does not run JavaScript.
+description: Fetch a web page as clean Markdown with the mdget CLI (reader-mode extraction, no summarizing model in between). Use it to read HTML pages such as docs, articles and READMEs in place of curl, wget or WebFetch; `-m` prints only the YAML frontmatter (title, source, word count, and an excerpt when the page has one) for triage. It rejects PDFs, feeds and binary files and does not run JavaScript.
 ---
 
 # Skill: mdget — Fetch Web Pages as Markdown
@@ -56,7 +56,7 @@ Run `mdget --help` for the full list. The most useful ones:
 | `-q` / `--quiet` | Suppress stderr progress messages |
 | `--no-images` | Strip image references from output |
 | `--max-length N` | Truncate output to N characters |
-| `-m` | Metadata only (title, word count, excerpt) — great for triage |
+| `-m` | Metadata only: YAML frontmatter with title, source, word count, and excerpt when present — great for triage |
 | `-o FILE` | Save output to a file |
 | `-O` | Auto-generate filename from page title |
 | `--raw` | Skip readability extraction, convert full HTML |
