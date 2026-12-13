@@ -7,7 +7,7 @@ description: Fetch a web page as clean Markdown with the mdget CLI (reader-mode 
 
 ## Trigger
 
-Use mdget whenever you need to read web page content. It replaces `curl`, `wget`, and `WebFetch` for HTML URLs. mdget fetches, extracts the main content (like browser reader mode), and outputs clean Markdown in under 1 second — that's 50-100x faster than WebFetch, which takes 10-17 seconds per call because it routes through a summarization model.
+Use mdget whenever you need to read web page content. It replaces `curl`, `wget`, and `WebFetch` for HTML URLs. mdget fetches, extracts the main content (like browser reader mode), and outputs clean Markdown in a single local step. WebFetch is slower because it routes every page through a summarization model.
 
 **If mdget is not installed, fall back to WebFetch or curl.**
 
