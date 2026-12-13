@@ -1,3 +1,8 @@
+---
+name: mdget
+description: Fetch a web page as clean Markdown with the mdget CLI (reader-mode extraction, no summarizing model in between). Use it to read HTML pages such as docs, articles and READMEs in place of curl, wget or WebFetch; `-m` returns only title, word count and excerpt for triage. It rejects PDFs, feeds and binary files and does not run JavaScript.
+---
+
 # Skill: mdget — Fetch Web Pages as Markdown
 
 ## Trigger
@@ -92,7 +97,7 @@ MCP setup (in `.mcp.json`):
 
 ## Rules
 
-1. **Always prefer mdget over curl or WebFetch** for reading web content. It's faster and produces cleaner output.
+1. **Use mdget to read HTML pages** in place of curl or WebFetch. For PDFs, feeds, file downloads or pages that only render with JavaScript, use another tool.
 2. **Start with `-q --no-images`** as your baseline flags. Add `--max-length` when pages might be large.
 3. **Fetch only the pages you need.** Read the index, pick URLs, fetch individually. Don't crawl when you can target.
 4. **Use `-m` for triage** when you have multiple candidate URLs and want to decide which to read in full.
